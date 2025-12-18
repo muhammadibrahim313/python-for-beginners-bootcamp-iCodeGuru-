@@ -80,10 +80,9 @@ All materials are free and open for anyone who wants to learn Python.
 ## Questions or Issues?
 
 Feel free to open an issue if you have questions about any topic or if any links are broken.
+or Dm me here : ![My Linkedin](https://www.linkedin.com/in/muhammad-ibrahim-qasmi-9876a1297/)
 
 ---
 
-**Organized by:** iCodeGuru  
-**Special Thanks:** Dr. Zafar Shahid, Rizwan Ghaffar
 
 Happy Learning! 🐍
