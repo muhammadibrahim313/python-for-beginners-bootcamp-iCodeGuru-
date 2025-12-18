@@ -59,8 +59,6 @@ This bootcamp was conducted at **iCodeGuru** as volunteer work to help students 
 **Guest Trainers:**
 - Allah Nawaz
 - Muhammad Husnain
-- Asad Nawaz
-- Ahmad Fakhar
 
 **Moderators:**
 - Muhammad Ibrahim Qasmi
@@ -80,7 +78,7 @@ All materials are free and open for anyone who wants to learn Python.
 ## Questions or Issues?
 
 Feel free to open an issue if you have questions about any topic or if any links are broken.
-or Dm me here : ![My Linkedin](https://www.linkedin.com/in/muhammad-ibrahim-qasmi-9876a1297/)
+
 
 ---
 
